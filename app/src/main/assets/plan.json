@@ -1,0 +1,11 @@
+{"version":1,
+"zones":"Z1 >7:00 · Z2 6:30-7:00 · Z3 6:10-6:30 · Z4 5:40-6:10 · Z5 5:15-5:40 (min/km)",
+"days":[
+{"title":"Fuerza A","items":["Dominadas 5x3, 2 en reserva, 2-3 min","Flexiones 4x8-10, 90 s","Fondos en paralelas 4x4-8, 2 min (sin dolor de hombro)","Remo en barra baja 4x8-10, 90 s","Elevaciones de rodillas colgado 3x8-12"]},
+{"title":"Series Z4 + piernas","items":["10 min Z2","4x5 min Z4, 2 min Z1","10 min Z1-Z2","Sentadilla búlgara 3x8 por pierna","Gemelo a una pierna 3x12"]},
+{"title":"Fuerza B","items":["Dominadas negativas 4x3 (bajada 4 s)","Flexiones declinadas o lentas 4x6-10","Fondos 3x4-8","Remo en barra baja 3x10","Plancha 3x30-45 s"]},
+{"title":"Rodaje suave","items":["30-40 min Z2 (si no puedes hablar, baja el ritmo)"]},
+{"title":"Fuerza C (ligera)","items":["Dominadas 5x2 técnicas","Flexiones 3x8","Remo 3x8","Puente de glúteo 3x12","Hollow 3x20 s"]},
+{"title":"Descanso","items":["Sábado: descanso completo"]},
+{"title":"Tirada larga","items":["45 min Z2; +5 min por semana hasta 70; semana 4 de descarga"]}
+]}
